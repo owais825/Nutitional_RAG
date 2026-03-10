@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nutrition AI Assistant</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script crossorigin src="https://unpkg.com/react@18/umd/react.production.min.js"></script>
+    <script crossorigin src="https://unpkg.com/react-dom@18/umd/react-dom.production.min.js"></script>
+    <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+</head>
+<body class="bg-gray-50">
+    <div id="root"></div>
+    
+    <script type="text/babel">
+        const { useState } = React;
+        const API_URL = 'http://localhost:8000';
+
+        function App() {
+            const [query, setQuery] = useState('');
+            const [answer, setAnswer] = useState('');
+            const [sources, setSources] = useState([]);
+            const [loading, setLoading] = useState(false);
+            const [mode, setMode] = useState('ask');
+
+            const handleSubmit = async (e) => {
+                e.preventDefault();
+                if (!query.trim()) return;
+
+                setLoading(true);
+                setAnswer('');
+                setSources([]);
+
+                try {
+                    const endpoint = mode === 'ask' ? '/api/ask' : '/api/search';
+                    const response = await fetch(`${API_URL}${endpoint}`, {
+                        method: 'POST',
+                        headers: { 'Content-Type': 'application/json' },
+                        body: JSON.stringify({ query, top_k: 5 })
+                    });
+
+                    const data = await response.json();
+
+                    if (mode === 'ask') {
+                        setAnswer(data.answer);
+                        setSources(data.sources);
+                    } else {
+                        setSources(data.results.map(r => ({
+                            page: r.metadata.page,
+                            content: r.content,
+                            similarity: r.similarity
+                        })));
+                    }
+                } catch (error) {
+                    setAnswer(`Error: ${error.message}. Make sure backend is running on port 8000.`);
+                } finally {
+                    setLoading(false);
+                }
+            };
+
+            return (
+                <div className="min-h-screen py-12 px-4">
+                    <div className="max-w-4xl mx-auto">
+                        <div className="text-center mb-8">
+                            <h1 className="text-4xl font-bold text-gray-900 mb-2">
+                                🥗 Nutrition AI Assistant
+                            </h1>
+                            <p className="text-gray-600">
+                                Ask questions about nutrition and get AI-powered answers
+                            </p>
+                        </div>
+
+                        <div className="flex justify-center gap-4 mb-6">
+                            <button
+                                onClick={() => setMode('ask')}
+                                className={`px-6 py-2 rounded-lg font-medium ${
+                                    mode === 'ask'
+                                        ? 'bg-blue-600 text-white'
+                                        : 'bg-gray-200 text-gray-700'
+                                }`}
+                            >
+                                💬 Ask AI
+                            </button>
+                            <button
+                                onClick={() => setMode('search')}
+                                className={`px-6 py-2 rounded-lg font-medium ${
+                                    mode === 'search'
+                                        ? 'bg-blue-600 text-white'
+                                        : 'bg-gray-200 text-gray-700'
+                                }`}
+                            >
+                                🔍 Search Only
+                            </button>
+                        </div>
+
+                        <form onSubmit={handleSubmit} className="mb-8">
+                            <div className="flex gap-2">
+                                <input
+                                    type="text"
+                                    value={query}
+                                    onChange={(e) => setQuery(e.target.value)}
+                                    placeholder="Ask about nutrition... (e.g., What are the benefits of protein?)"
+                                    className="flex-1 px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent"
+                                />
+                                <button
+                                    type="submit"
+                                    disabled={loading}
+                                    className="px-8 py-3 bg-blue-600 text-white rounded-lg hover:bg-blue-700 disabled:bg-gray-400 font-medium"
+                                >
+                                    {loading ? '⏳' : mode === 'ask' ? '💬 Ask' : '🔍 Search'}
+                                </button>
+                            </div>
+                        </form>
+
+                        {answer && (
+                            <div className="bg-white rounded-lg shadow-lg p-6 mb-6">
+                                <h2 className="text-xl font-bold text-gray-900 mb-3">
+                                    🤖 AI Answer:
+                                </h2>
+                                <p className="text-gray-800 leading-relaxed whitespace-pre-wrap">
+                                    {answer}
+                                </p>
+                            </div>
+                        )}
+
+                        {sources.length > 0 && (
+                            <div className="bg-white rounded-lg shadow-lg p-6">
+                                <h2 className="text-xl font-bold text-gray-900 mb-4">
+                                    📚 Sources ({sources.length}):
+                                </h2>
+                                <div className="space-y-4">
+                                    {sources.map((source, idx) => (
+                                        <div
+                                            key={idx}
+                                            className="border-l-4 border-blue-500 pl-4 py-2"
+                                        >
+                                            <div className="flex items-center gap-2 mb-2">
+                                                <span className="bg-blue-100 text-blue-800 px-3 py-1 rounded-full text-sm font-medium">
+                                                    Page {source.page}
+                                                </span>
+                                                <span className="text-sm text-gray-500">
+                                                    Similarity: {(source.similarity * 100).toFixed(1)}%
+                                                </span>
+                                            </div>
+                                            <p className="text-gray-700">
+                                                {source.content}
+                                            </p>
+                                        </div>
+                                    ))}
+                                </div>
+                            </div>
+                        )}
+
+                        {!answer && !sources.length && (
+                            <div className="bg-gray-100 rounded-lg p-6">
+                                <h3 className="font-semibold text-gray-900 mb-3">
+                                    💡 Try asking:
+                                </h3>
+                                <ul className="space-y-2 text-gray-700">
+                                    <li
+                                        onClick={() => setQuery('What are the health benefits of protein?')}
+                                        className="cursor-pointer hover:text-blue-600"
+                                    >
+                                        • What are the health benefits of protein?
+                                    </li>
+                                    <li
+                                        onClick={() => setQuery('How much vitamin C should I consume daily?')}
+                                        className="cursor-pointer hover:text-blue-600"
+                                    >
+                                        • How much vitamin C should I consume daily?
+                                    </li>
+                                    <li
+                                        onClick={() => setQuery('What foods are high in fiber?')}
+                                        className="cursor-pointer hover:text-blue-600"
+                                    >
+                                        • What foods are high in fiber?
+                                    </li>
+                                </ul>
+                            </div>
+                        )}
+                    </div>
+                </div>
+            );
+        }
+
+        const root = ReactDOM.createRoot(document.getElementById('root'));
+        root.render(<App />);
+    </script>
+</body>
+</html>

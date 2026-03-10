@@ -1,0 +1,83 @@
+# Python cache and compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual environments
+env/
+venv/
+ENV/
+.venv
+
+# Build artifacts
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Environment files (contains secrets!)
+.env
+.env.local
+.env.*.local
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Git
+.git/
+.gitignore
+.gitattributes
+
+# Documentation
+*.md
+README.md
+docs/
+
+# Docker files (don't copy Docker files into Docker!)
+Dockerfile
+docker-compose.yml
+docker-compose.*.yml
+.dockerignore
+
+# Logs
+*.log
+logs/
+
+# Database files (if local)
+*.db
+*.sqlite
+*.sqlite3
+
+# Large data files (optional)
+*.pdf
+*.csv
+data/
+
+# Node modules (if you had frontend build)
+node_modules/
+npm-debug.log
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# Test files (optional)
+tests/
+test_*.py
+*_test.py
+pytest_cache/
+.coverage
+htmlcov/
+
+# Temporary files
+*.tmp
+*.temp
+tmp/
+temp/

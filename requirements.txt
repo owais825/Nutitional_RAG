@@ -1,0 +1,21 @@
+# PDF Processing (newer version with pre-built wheels)
+PyMuPDF>=1.23.0
+
+# Tokenization
+tiktoken
+
+# Database
+supabase
+
+# Embeddings - choose ONE:
+# Option 1: Google Gemini
+google-generativeai
+
+tqdm
+
+# Environment variables
+python-dotenv
+fastapi
+uvicorn[standard]
+groq
+pydantic
