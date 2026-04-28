@@ -1,0 +1,135 @@
+{
+  "summary": {
+    "faithfulness": 0.3472,
+    "answer_relevancy": 0.4795,
+    "context_precision": 0.0,
+    "context_recall": 0.25
+  },
+  "overall": 0.2692,
+  "per_question": [
+    {
+      "user_input": "What are the main functions of vitamin C in the body?",
+      "retrieved_contexts": [
+        "Coenzymes and cofactors are the particular vitamin or mineral required for enzymes to catalyze a specific reaction. Vitamin C Vitamin C, also commonly called ascorbic acid, is a water[-soluble micronutrient essential in the diet for humans, although most other mammals can readily synthesize it. Vita",
+        "holds the collagen fibers together and without sufficient levels in the body, collagen strands are weak and abnormal. (Figure 9.8 \u201cThe Role of Vitamin C in Collagen Synthesis\u201d) Figure 9.8 The Role of Vitamin C in Collagen Synthesis Image by Allison Calabrese / CC BY 4.0 Vitamin C levels in the body ",
+        "Image by Allison Calabrese / CC BY 4.0 catabolism. Also, it functions to release glucose from glycogen in the catabolic pathway of glycogenolysis and is required by enzymes for the synthesis of multiple neurotransmitters and hemoglobin (Figure 9.15 \u201cThe Function of Vitamin B6 in Amino Acid Metabolis",
+        "Iron 18 mg Vitamin D 400 IU Vitamin E 30 IU Vitamin K 80 \u00b5g Thiamin 1.5 mg Riboflavin 1.7 mg Niacin 20 mg Vitamin B6 2 mg Folate/Folic Acid 400 \u00b5g Vitamin B12 6 \u00b5g Biotin 300 \u00b5g Pantothenic Acid 10 mg Discovering Nutrition Facts | 723",
+        "Nutrient Original DV Total Fat 65 g Saturated Fat 20 g Cholesterol 300 mg Sodium 2400 mg Potassium 3500 mg Total Carbohydrate 300 g Dietary Fiber 25 g Protein 50 g Vitamin A 5000 IU Vitamin C 60 mg Calcium 1000 mg 722 | Discovering Nutrition Facts"
+      ],
+      "response": "Based on the provided context, the main functions of vitamin C in the body are:\n\n1. Acting as an antioxidant, scavenging reactive oxygen species, reactive nitrogen species, and many other free radicals.\n2. Aiding in the regeneration of vitamin E.\n3. Playing a role in the synthesis and maintenance of collagen, the most abundant protein in the body.\n4. Acting as a required part of several enzymes, including those involved in signaling molecules in the brain, some hormones, and amino acids.\n\nThese functions are mentioned in Source 1. If more information is needed, it would require additional context.",
+      "reference": "Vitamin C is an essential antioxidant that supports immune function, collagen synthesis, wound healing, and iron absorption.",
+      "faithfulness": 0.0,
+      "answer_relevancy": 1.0,
+      "context_precision": 0.0,
+      "context_recall": 0.0
+    },
+    {
+      "user_input": "How much protein does an adult need per day?",
+      "retrieved_contexts": [
+        "requirements during adulthood. Adulthood begins at the end of adolescents and continues until the end of one\u2019s life. During adulthood, the human body will reach maximum cardiac output specifically between ages twenty and thirty. Bone and muscle mass also reach optimal levels, and physical activity h",
+        "The Health At Every Size\u00ae Principles are: 1. Weight Inclusivity: Accepting and respecting the diversity of body shapes and sizes 2. Health Enhancement: Recognizing that health and well-being are multi-dimensional and that they include physical, social, spiritual, occupational, emotional, and intelle",
+        "into the blood, which transports it to the brain. Concurrently, blood transports oxygen to support the metabolism of glucose to provide energy in the brain. Healthy blood conducts its duties rapidly, avoiding hypoglycemic coma and death. This is just one example of the body\u2019s survival mechanisms exe",
+        "Blood\u2019s Function in the Body and in Metabolism Support You know you cannot live without blood, and that your heart pumps your blood over a vast network of veins and arteries within your body, carrying oxygen to your cells. However, beyond these basic facts, what do you know about your blood? Blood t",
+        "the Centers for Disease Control and Prevention (CDC), heart disease is the leading cause of death in the United States.2 The disease generally starts with atherosclerosis, or a hardening of the arteries, a chronic condition so common that most people show signs of it by the time they turn thirty. Ar"
+      ],
+      "response": "The provided context does not contain enough information to answer the question about the daily protein needs of an adult. The sources provided discuss various topics such as physical activity, nutrition, blood health, and cardiovascular disease, but they do not specify the daily protein requirements for adults.",
+      "reference": "The recommended dietary allowance for protein is 0.8 grams per kilogram of body weight per day for adults.",
+      "faithfulness": 0.0,
+      "answer_relevancy": 0.9169811000028733,
+      "context_precision": 0.0,
+      "context_recall": 0.0
+    },
+    {
+      "user_input": "What foods are high in calcium?",
+      "retrieved_contexts": [
+        "Additionally, a person should consume 8 ounces of cooked seafood every week (typically as two 4-ounce servings) to assure they are getting the healthy omega-3 fatty acids that have been linked to a lower risk for heart disease. Another tip is choosing to eat dry beans, peas, or soy products as a mai",
+        "\u2022 Get your protein from foods such as soybeans, tofu, tempeh, lentils, and beans, beans, and more beans. Many of these foods are high in zinc too. \u2022 Eat foods fortified with vitamins B12 and D and calcium. Some examples are soy milk and fortified cereals. \u2022 Get enough iron in your diet by eating kid",
+        "Calcium UNIVERSITY OF HAWAI\u2018I AT M\u0100NOA FOOD SCIENCE AND HUMAN NUTRITION PROGRAM AND HUMAN NUTRITION PROGRAM Calcium\u2019s Functional Roles Calcium is the most abundant mineral in the body and greater than 99 percent of it is stored in bone tissue. Although only 1 percent of the calcium in the human body",
+        "Nutrition Ensuring adequate nutrition is a key component in maintaining bone health. Having low dietary intakes of calcium and vitamin D are strong risk factors for developing osteoporosis. Another key nutrient for bone health is protein. Remember that the protein collagen comprises almost one third",
+        "progresses, the amount of red blood cells will increase to catch up with the total blood volume. Vitamin D and Calcium Vitamin D regulates the calcium and phosphorus absorption and metabolism and plays a key role in maintaining optimal bone health. There is also growing evidence that vitamin D is im"
+      ],
+      "response": "Based on the provided context, the following foods are mentioned as being high in calcium or fortified with calcium:\n\n1. Soy milk\n2. Fortified cereals\n3. Dairy products (implied, as calcium is mentioned in the context of bone health and dairy products are a common source of calcium, but not explicitly listed)\n\nNote: The context does not provide an exhaustive list of calcium-rich foods, but rather mentions a few examples. If you're looking for a comprehensive list, additional information would be required.",
+      "reference": "Foods high in calcium include dairy products like milk, cheese and yogurt, as well as leafy greens, tofu, almonds, and fortified foods.",
+      "faithfulness": 0.0,
+      "answer_relevancy": 0.9380874580442313,
+      "context_precision": 0.0,
+      "context_recall": 0.0
+    },
+    {
+      "user_input": "What are the effects of iron deficiency?",
+      "retrieved_contexts": [
+        "deficient and 30 percent of the world population has irondeficiency anemia.3\u00a0The main causes of iron deficiency worldwide are parasitic worm infections in the gut causing excessive blood loss, and malaria, a parasitic disease causing the destruction of red blood cells. In the developed world, iron d",
+        "Image by Allison Calabrese / CC BY 4.0 catabolism. Also, it functions to release glucose from glycogen in the catabolic pathway of glycogenolysis and is required by enzymes for the synthesis of multiple neurotransmitters and hemoglobin (Figure 9.15 \u201cThe Function of Vitamin B6 in Amino Acid Metabolis",
+        "Iron 18 mg Vitamin D 400 IU Vitamin E 30 IU Vitamin K 80 \u00b5g Thiamin 1.5 mg Riboflavin 1.7 mg Niacin 20 mg Vitamin B6 2 mg Folate/Folic Acid 400 \u00b5g Vitamin B12 6 \u00b5g Biotin 300 \u00b5g Pantothenic Acid 10 mg Discovering Nutrition Facts | 723",
+        "holds the collagen fibers together and without sufficient levels in the body, collagen strands are weak and abnormal. (Figure 9.8 \u201cThe Role of Vitamin C in Collagen Synthesis\u201d) Figure 9.8 The Role of Vitamin C in Collagen Synthesis Image by Allison Calabrese / CC BY 4.0 Vitamin C levels in the body ",
+        "Coenzymes and cofactors are the particular vitamin or mineral required for enzymes to catalyze a specific reaction. Vitamin C Vitamin C, also commonly called ascorbic acid, is a water[-soluble micronutrient essential in the diet for humans, although most other mammals can readily synthesize it. Vita"
+      ],
+      "response": "Based on the provided context, the effects of iron deficiency include:\n\n1. Iron-deficiency anemia\n2. Poor growth\n3. Failure to thrive\n4. Poor performance in school\n5. Mental, motor, and behavioral disorders\n\nAdditionally, iron deficiency can cause anemia, which can lead to symptoms such as muscle weakness, fatigue, and shortness of breath. However, it's worth noting that these specific symptoms are mentioned in the context of vitamin B6 deficiency, not iron deficiency. \n\nIn the context of iron deficiency, it is mentioned that it can cause anemia, but the specific symptoms of anemia caused by iron deficiency are not detailed in the provided sources.",
+      "reference": "Iron deficiency can lead to anemia, causing fatigue, weakness, pale skin, shortness of breath, and impaired immune function.",
+      "faithfulness": 0.0,
+      "answer_relevancy": 0.0,
+      "context_precision": 0.0,
+      "context_recall": 1.0
+    },
+    {
+      "user_input": "What is the role of dietary fiber in digestion?",
+      "retrieved_contexts": [
+        "Image by Allison Calabrese / CC BY 4.0 fiber intake because of what the breakdown products of the fiber do for the colon. The bacterial breakdown of fiber in the large intestine releases short-chain fatty acids. These molecules have been found to nourish colonic cells, inhibit colonic inflammation, ",
+        "From the Small Intestine to the Large Intestine The process of digestion is fairly efficient. Any food that is still incompletely broken down (usually less than ten percent of food consumed) and the food\u2019s indigestible fiber content move from the small intestine to the large intestine (colon) throug",
+        "From the Mouth to the Stomach Unless you are eating it raw, the first step in egg digestion (or any other protein food) involves chewing. The teeth begin the mechanical breakdown of the large egg pieces into smaller pieces that can be swallowed. The salivary glands provide some saliva to aid swallow",
+        "Digestion and Absorption of Lipids UNIVERSITY OF HAWAI\u2018I AT M\u0100NOA FOOD SCIENCE AND HUMAN NUTRITION PROGRAM AND HUMAN NUTRITION PROGRAM Lipids are large molecules and generally are not water-soluble. Like carbohydrates and protein, lipids are broken into small components for absorption. Since most of",
+        "Image by Allison Calabrese / CC BY 4.0 Illustrated diagram of human body showing lipid digestion and absorption. 1. Small amount of lipid digestion occurs in stomach due to gastric lipase produced in stomach 2. Bile produced in liver, stored in gallbladder, release into small intestine to aid digest"
+      ],
+      "response": "Based on the provided context, the role of dietary fiber in digestion is to provide nourishment to colonic cells, inhibit colonic inflammation, and stimulate the immune system. The bacterial breakdown of fiber in the large intestine releases short-chain fatty acids, which have these beneficial effects. Additionally, indigestible fiber increases stool bulk and softness, increasing transit time in the large intestine and facilitating feces elimination. However, it is also noted that consuming foods high in fiber can lead to increased gas production due to the byproducts of bacterial digestion of fiber. \n\nIt is also mentioned that a high dietary-fiber intake may be linked to a decreased risk for colon cancer, although this information is not directly related to the role of fiber in digestion. \n\nNo other specific roles of dietary fiber in digestion are mentioned in the provided context.",
+      "reference": "Dietary fiber aids digestion by adding bulk to stool, promoting regular bowel movements, feeding beneficial gut bacteria, and reducing the risk of constipation and colorectal disease.",
+      "faithfulness": 0.0,
+      "answer_relevancy": 0.980590013360983,
+      "context_precision": 0.0,
+      "context_recall": 0.0
+    },
+    {
+      "user_input": "What are omega-3 fatty acids and why are they important?",
+      "retrieved_contexts": [
+        "No context available."
+      ],
+      "response": "I don't have enough relevant information in my knowledge base to answer this question confidently. Please try rephrasing or ask about a different nutrition topic.",
+      "reference": "Omega-3 fatty acids are essential fats found in fish and flaxseeds. They support heart health, brain function, and reduce inflammation.",
+      "faithfulness": 0.25,
+      "answer_relevancy": 0.0,
+      "context_precision": 0.0,
+      "context_recall": 0.0
+    },
+    {
+      "user_input": "What happens if you consume too much sodium?",
+      "retrieved_contexts": [
+        "Sodium Imbalances Sweating is a homeostatic mechanism for maintaining body temperature, which influences fluid and electrolyte balance. Sweat is mostly water but also contains some electrolytes, mostly sodium and chloride. Under normal environmental conditions (i.e., not hot, humid days) water and s",
+        "\u201cHeat Index\u201d by National Weather Service, Southern Region Headquarter s / Public Domain Hyponatremia Sweating during exercise helps our bodies to stay cool. Sweat consists of mostly water but it also causes losses of sodium, potassium, calcium and magnesium. During most exercises, the amount of sodi",
+        "can be avoided by drinking the correct amount of water, which is about 1 cup every twenty minutes during the event. Sports drinks are better at restoring fluid and blood-glucose levels than replacing electrolytes. During an endurance event you would be better off drinking water and eating an energy ",
+        "drinking sports drinks instead of plain water enhances endurance or performance in individuals exercising less than one hour and at low to moderate intensities. A well-concocted sports drink contains sugar, water, and sodium in the correct proportions so that hydration is optimized. The sugar is hel",
+        "the sodium lost in sweat and promotes fluid uptake in the small intestine, improving hydration. In this chapter we will discuss the importance and functions of fluid and electrolyte balance in the human body, the consequences of getting too much or too little of water and electrolytes, the best diet"
+      ],
+      "response": "The provided context does not contain enough information to answer the question about what happens if you consume too much sodium. The context primarily discusses sodium loss through sweat, hyponatremia (low blood-sodium level), and the importance of replacing sodium during endurance exercises, but it does not address the effects of excessive sodium consumption.",
+      "reference": "Excessive sodium intake can raise blood pressure, increase risk of cardiovascular disease, cause water retention, and strain the kidneys.",
+      "faithfulness": 0.0,
+      "answer_relevancy": 0.0,
+      "context_precision": 0.0,
+      "context_recall": 0.0
+    },
+    {
+      "user_input": "What is the sugar index and how does it affect blood glucose?",
+      "retrieved_contexts": [
+        "The Food and Nutrition Board of the Institute of Medicine (IOM) defines added sugars as \u201csugars and syrups that are added to foods during processing or preparation.\u201d The IOM goes on to state, \u201cMajor sources of added sugars include soft drinks, sports drinks, cakes, cookies, pies, fruitades, fruit pu",
+        "with osteoporosis may not know he has the disease until he experiences a bone break or fracture. Detection and treatment of osteoporosis, before the occurrence of a fracture, can significantly improve the quality of life. To detect osteopenia or osteoporosis, BMD must be measured by the DEXA procedu",
+        "butter. Replace less flavorful cheeses with small amounts of strongly flavored cheeses such as romano, parmesan, and asiago. Now that you have gained a wealth of information and food for thought to enable you to make changes to your dietary pattern we hope that your desire to pursue a healthier life",
+        "Tom Vilsack says, \u201cThe bottom line is that most Americans need to trim their waistlines to reduce the risk of developing diet-related chronic disease. Improving our eating habits is not only good for every individual and family, but also for our country.\u201d The 2015 Dietary Guidelines focus on eating ",
+        "The common occurrence of advanced xerophthalmia in children who died from infectious diseases led scientists to hypothesize that supplementing vitamin A in the diet for children with xerophthalmia might reduce disease-related mortality. In Asia in the late 1980s, targeted populations of children wer"
+      ],
+      "response": "The provided context does not contain enough information to answer the question about the sugar index and its effect on blood glucose. The context discusses added sugars, osteoporosis, dietary patterns, and vitamin A, but it does not mention the sugar index or its relationship to blood glucose. Therefore, I cannot provide a definitive answer to this question based on the given context.",
+      "reference": "The glycemic index measures how quickly a carbohydrate-containing food raises blood glucose levels compared to pure glucose.",
+      "faithfulness": 0.4444444444444444,
+      "answer_relevancy": 0.0,
+      "context_precision": 0.0,
+      "context_recall": 0.0
+    }
+  ]
+}

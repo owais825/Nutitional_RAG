@@ -7,15 +7,19 @@ tiktoken
 # Database
 supabase
 
-# Embeddings - choose ONE:
-# Option 1: Google Gemini
-google-generativeai
-
 tqdm
 
 # Environment variables
 python-dotenv
 fastapi
-uvicorn[standard]
+uvicorn
 groq
 pydantic
+langchain-huggingface
+sentence-transformers
+numpy
+ragas
+datasets
+langchain-groq
+langchain-community
+langfuse
